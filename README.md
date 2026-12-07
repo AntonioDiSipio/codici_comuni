@@ -52,4 +52,5 @@ Ogni record contiene i seguenti campi:
 
 
 
-_Ultimo controllo automatico: 2026-11-30 14:47:56 UTC_
+
+_Ultimo controllo automatico: 2026-12-07 14:33:19 UTC_
