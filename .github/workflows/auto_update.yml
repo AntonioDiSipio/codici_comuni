@@ -31,8 +31,9 @@ jobs:
 
       - name: Aggiorna timestamp nel README
         run: |
-          sed -i '/_Ultimo controllo automatico/d' README.md
-          echo -e "\n_Ultimo controllo automatico: $(date +'%Y-%m-%d %H:%M:%S UTC')_" >> README.md
+          sed -i '/^_Ultimo controllo automatico:/d' README.md
+          sed -i -e :a -e '/^\n*$/{$d;N;ba' -e '}' README.md
+          printf '\n_Ultimo controllo automatico: %s_\n' "$(date +'%Y-%m-%d %H:%M:%S UTC')" >> README.md
 
       - name: Committa e spingi le modifiche
         run: |

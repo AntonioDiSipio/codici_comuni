@@ -36,21 +36,14 @@ Ogni record contiene i seguenti campi:
   "regione": "Veneto",
   "codice_istat": "028001"
 }
+```
 
+---
 
+## 📄 Licenza
 
+Il codice di questo repository è distribuito con licenza **GNU General Public License v3.0 (GPL-3.0)** — vedi il file [`LICENSE`](LICENSE) per i dettagli.
 
-
-
-
-
-
-
-
-
-
-
-
-
+I dati originali dei comuni italiani sono estratti dalla fonte ufficiale **ISTAT** e sono soggetti alla relativa licenza open data ([CC BY](https://www.istat.it/it/note-legali)).
 
 _Ultimo controllo automatico: 2026-12-07 14:33:19 UTC_

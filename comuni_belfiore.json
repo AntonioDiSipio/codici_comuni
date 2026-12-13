@@ -121,7 +121,7 @@
   {
     "codice_belfiore":"A024",
     "nome":"Acerra",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063001"
   },
@@ -359,7 +359,7 @@
   {
     "codice_belfiore":"A064",
     "nome":"Afragola",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063002"
   },
@@ -380,7 +380,7 @@
   {
     "codice_belfiore":"A068",
     "nome":"Agerola",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063003"
   },
@@ -1549,7 +1549,7 @@
   {
     "codice_belfiore":"A268",
     "nome":"Anacapri",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063004"
   },
@@ -2578,7 +2578,7 @@
   {
     "codice_belfiore":"A455",
     "nome":"Arzano",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063005"
   },
@@ -3061,7 +3061,7 @@
   {
     "codice_belfiore":"A535",
     "nome":"Bacoli",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063006"
   },
@@ -3495,7 +3495,7 @@
   {
     "codice_belfiore":"A617",
     "nome":"Barano d'Ischia",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063007"
   },
@@ -5917,14 +5917,14 @@
   {
     "codice_belfiore":"B076",
     "nome":"Boscoreale",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063008"
   },
   {
     "codice_belfiore":"B077",
     "nome":"Boscotrecase",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063009"
   },
@@ -6652,7 +6652,7 @@
   {
     "codice_belfiore":"B227",
     "nome":"Brusciano",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063010"
   },
@@ -7275,7 +7275,7 @@
   {
     "codice_belfiore":"B371",
     "nome":"Caivano",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063011"
   },
@@ -7737,7 +7737,7 @@
   {
     "codice_belfiore":"B452",
     "nome":"Calvizzano",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063012"
   },
@@ -8346,7 +8346,7 @@
   {
     "codice_belfiore":"B565",
     "nome":"Camposano",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063013"
   },
@@ -9067,7 +9067,7 @@
   {
     "codice_belfiore":"B696",
     "nome":"Capri",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063014"
   },
@@ -9312,7 +9312,7 @@
   {
     "codice_belfiore":"B740",
     "nome":"Carbonara di Nola",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063015"
   },
@@ -9389,7 +9389,7 @@
   {
     "codice_belfiore":"B759",
     "nome":"Cardito",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063016"
   },
@@ -10229,7 +10229,7 @@
   {
     "codice_belfiore":"B905",
     "nome":"Casalnuovo di Napoli",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063017"
   },
@@ -10306,7 +10306,7 @@
   {
     "codice_belfiore":"B922",
     "nome":"Casamarciano",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063018"
   },
@@ -10320,14 +10320,14 @@
   {
     "codice_belfiore":"B924",
     "nome":"Casamicciola Terme",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063019"
   },
   {
     "codice_belfiore":"B925",
     "nome":"Casandrino",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063020"
   },
@@ -10446,7 +10446,7 @@
   {
     "codice_belfiore":"B946",
     "nome":"Casavatore",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063021"
   },
@@ -10607,7 +10607,7 @@
   {
     "codice_belfiore":"B980",
     "nome":"Casola di Napoli",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063022"
   },
@@ -10656,7 +10656,7 @@
   {
     "codice_belfiore":"B990",
     "nome":"Casoria",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063023"
   },
@@ -11503,7 +11503,7 @@
   {
     "codice_belfiore":"C129",
     "nome":"Castellammare di Stabia",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063024"
   },
@@ -11790,7 +11790,7 @@
   {
     "codice_belfiore":"C188",
     "nome":"Castello di Cisterna",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063025"
   },
@@ -12523,18 +12523,18 @@
     "codice_istat":"075019"
   },
   {
-    "codice_belfiore":"C337",
-    "nome":"Castro",
-    "provincia":"BG",
-    "regione":"Lombardia",
-    "codice_istat":"016065"
-  },
-  {
     "codice_belfiore":"M261",
     "nome":"Castro",
     "provincia":"LE",
     "regione":"Puglia",
     "codice_istat":"075096"
+  },
+  {
+    "codice_belfiore":"C337",
+    "nome":"Castro",
+    "provincia":"BG",
+    "regione":"Lombardia",
+    "codice_istat":"016065"
   },
   {
     "codice_belfiore":"C338",
@@ -13365,7 +13365,7 @@
   {
     "codice_belfiore":"C495",
     "nome":"Cercola",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063026"
   },
@@ -14401,7 +14401,7 @@
   {
     "codice_belfiore":"C675",
     "nome":"Cicciano",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063027"
   },
@@ -14499,7 +14499,7 @@
   {
     "codice_belfiore":"C697",
     "nome":"Cimitile",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063028"
   },
@@ -15724,7 +15724,7 @@
   {
     "codice_belfiore":"C929",
     "nome":"Comiziano",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063029"
   },
@@ -16935,7 +16935,7 @@
   {
     "codice_belfiore":"D170",
     "nome":"Crispano",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063030"
   },
@@ -18188,7 +18188,7 @@
   {
     "codice_belfiore":"H243",
     "nome":"Ercolano",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063064"
   },
@@ -19672,7 +19672,7 @@
   {
     "codice_belfiore":"D702",
     "nome":"Forio",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063031"
   },
@@ -20162,14 +20162,14 @@
   {
     "codice_belfiore":"D789",
     "nome":"Frattamaggiore",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063032"
   },
   {
     "codice_belfiore":"D790",
     "nome":"Frattaminore",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063033"
   },
@@ -21646,7 +21646,7 @@
   {
     "codice_belfiore":"E054",
     "nome":"Giugliano in Campania",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063034"
   },
@@ -22066,7 +22066,7 @@
   {
     "codice_belfiore":"E131",
     "nome":"Gragnano",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063035"
   },
@@ -22563,7 +22563,7 @@
   {
     "codice_belfiore":"E224",
     "nome":"Grumo Nevano",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063036"
   },
@@ -23060,7 +23060,7 @@
   {
     "codice_belfiore":"E329",
     "nome":"Ischia",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063037"
   },
@@ -23529,7 +23529,7 @@
   {
     "codice_belfiore":"E396",
     "nome":"Lacco Ameno",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063038"
   },
@@ -24397,7 +24397,7 @@
   {
     "codice_belfiore":"E557",
     "nome":"Lettere",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063039"
   },
@@ -24677,7 +24677,7 @@
   {
     "codice_belfiore":"E620",
     "nome":"Liveri",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063040"
   },
@@ -24696,18 +24696,18 @@
     "codice_istat":"025030"
   },
   {
-    "codice_belfiore":"E623",
-    "nome":"Livo",
-    "provincia":"CO",
-    "regione":"Lombardia",
-    "codice_istat":"013130"
-  },
-  {
     "codice_belfiore":"E624",
     "nome":"Livo",
     "provincia":"TN",
     "regione":"Trentino-Alto Adige\/Südtirol",
     "codice_istat":"022106"
+  },
+  {
+    "codice_belfiore":"E623",
+    "nome":"Livo",
+    "provincia":"CO",
+    "regione":"Lombardia",
+    "codice_istat":"013130"
   },
   {
     "codice_belfiore":"E625",
@@ -26280,7 +26280,7 @@
   {
     "codice_belfiore":"E906",
     "nome":"Marano di Napoli",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063041"
   },
@@ -26497,14 +26497,14 @@
   {
     "codice_belfiore":"E954",
     "nome":"Mariglianella",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063042"
   },
   {
     "codice_belfiore":"E955",
     "nome":"Marigliano",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063043"
   },
@@ -26931,7 +26931,7 @@
   {
     "codice_belfiore":"F030",
     "nome":"Massa Lubrense",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063044"
   },
@@ -26959,7 +26959,7 @@
   {
     "codice_belfiore":"M289",
     "nome":"Massa di Somma",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063092"
   },
@@ -27379,7 +27379,7 @@
   {
     "codice_belfiore":"F111",
     "nome":"Melito di Napoli",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063045"
   },
@@ -27659,7 +27659,7 @@
   {
     "codice_belfiore":"F162",
     "nome":"Meta",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063046"
   },
@@ -29297,7 +29297,7 @@
   {
     "codice_belfiore":"F488",
     "nome":"Monte di Procida",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063047"
   },
@@ -31124,7 +31124,7 @@
   {
     "codice_belfiore":"F799",
     "nome":"Mugnano di Napoli",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063048"
   },
@@ -31285,7 +31285,7 @@
   {
     "codice_belfiore":"F839",
     "nome":"Napoli",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063049"
   },
@@ -31761,7 +31761,7 @@
   {
     "codice_belfiore":"F924",
     "nome":"Nola",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063050"
   },
@@ -31799,6 +31799,13 @@
     "provincia":"MO",
     "regione":"Emilia-Romagna",
     "codice_istat":"036027"
+  },
+  {
+    "codice_belfiore":"F931",
+    "nome":"None",
+    "provincia":"TO",
+    "regione":"Piemonte",
+    "codice_istat":"001168"
   },
   {
     "codice_belfiore":"F932",
@@ -33259,7 +33266,7 @@
   {
     "codice_belfiore":"G190",
     "nome":"Ottaviano",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063051"
   },
@@ -33791,7 +33798,7 @@
   {
     "codice_belfiore":"G283",
     "nome":"Palma Campania",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063052"
   },
@@ -35289,7 +35296,7 @@
   {
     "codice_belfiore":"G568",
     "nome":"Piano di Sorrento",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063053"
   },
@@ -35877,7 +35884,7 @@
   {
     "codice_belfiore":"G670",
     "nome":"Pimonte",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063054"
   },
@@ -36416,7 +36423,7 @@
   {
     "codice_belfiore":"G762",
     "nome":"Poggiomarino",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063055"
   },
@@ -36584,7 +36591,7 @@
   {
     "codice_belfiore":"G795",
     "nome":"Pollena Trocchia",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063056"
   },
@@ -36703,14 +36710,14 @@
   {
     "codice_belfiore":"G812",
     "nome":"Pomigliano d'Arco",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063057"
   },
   {
     "codice_belfiore":"G813",
     "nome":"Pompei",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063058"
   },
@@ -37200,7 +37207,7 @@
   {
     "codice_belfiore":"G902",
     "nome":"Portici",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063059"
   },
@@ -37578,7 +37585,7 @@
   {
     "codice_belfiore":"G964",
     "nome":"Pozzuoli",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063060"
   },
@@ -38103,7 +38110,7 @@
   {
     "codice_belfiore":"H072",
     "nome":"Procida",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063061"
   },
@@ -38257,7 +38264,7 @@
   {
     "codice_belfiore":"H101",
     "nome":"Qualiano",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063062"
   },
@@ -38320,7 +38327,7 @@
   {
     "codice_belfiore":"H114",
     "nome":"Quarto",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063063"
   },
@@ -40000,7 +40007,7 @@
   {
     "codice_belfiore":"H433",
     "nome":"Roccarainola",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063065"
   },
@@ -41643,18 +41650,18 @@
     "codice_istat":"014057"
   },
   {
-    "codice_belfiore":"H753",
-    "nome":"Samone",
-    "provincia":"TO",
-    "regione":"Piemonte",
-    "codice_istat":"001235"
-  },
-  {
     "codice_belfiore":"H754",
     "nome":"Samone",
     "provincia":"TN",
     "regione":"Trentino-Alto Adige\/Südtirol",
     "codice_istat":"022165"
+  },
+  {
+    "codice_belfiore":"H753",
+    "nome":"Samone",
+    "provincia":"TO",
+    "regione":"Piemonte",
+    "codice_istat":"001235"
   },
   {
     "codice_belfiore":"H755",
@@ -42275,7 +42282,7 @@
   {
     "codice_belfiore":"H860",
     "nome":"San Gennaro Vesuviano",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063066"
   },
@@ -42422,7 +42429,7 @@
   {
     "codice_belfiore":"H892",
     "nome":"San Giorgio a Cremano",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063067"
   },
@@ -42681,7 +42688,7 @@
   {
     "codice_belfiore":"H931",
     "nome":"San Giuseppe Vesuviano",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063068"
   },
@@ -43367,7 +43374,7 @@
   {
     "codice_belfiore":"I073",
     "nome":"San Paolo Bel Sito",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063069"
   },
@@ -43759,7 +43766,7 @@
   {
     "codice_belfiore":"I151",
     "nome":"San Sebastiano al Vesuvio",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063070"
   },
@@ -43855,18 +43862,18 @@
     "codice_istat":"061085"
   },
   {
-    "codice_belfiore":"I329",
-    "nome":"San Teodoro",
-    "provincia":"OT",
-    "regione":"Sardegna",
-    "codice_istat":"113021"
-  },
-  {
     "codice_belfiore":"I328",
     "nome":"San Teodoro",
     "provincia":"ME",
     "regione":"Sicilia",
     "codice_istat":"083090"
+  },
+  {
+    "codice_belfiore":"I329",
+    "nome":"San Teodoro",
+    "provincia":"OT",
+    "regione":"Sardegna",
+    "codice_istat":"113021"
   },
   {
     "codice_belfiore":"I347",
@@ -43934,7 +43941,7 @@
   {
     "codice_belfiore":"I391",
     "nome":"San Vitaliano",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063075"
   },
@@ -44249,7 +44256,7 @@
   {
     "codice_belfiore":"I208",
     "nome":"Sant'Agnello",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063071"
   },
@@ -44312,7 +44319,7 @@
   {
     "codice_belfiore":"I262",
     "nome":"Sant'Anastasia",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063072"
   },
@@ -44487,7 +44494,7 @@
   {
     "codice_belfiore":"I293",
     "nome":"Sant'Antimo",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063073"
   },
@@ -44508,7 +44515,7 @@
   {
     "codice_belfiore":"I300",
     "nome":"Sant'Antonio Abate",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063074"
   },
@@ -45005,7 +45012,7 @@
   {
     "codice_belfiore":"M273",
     "nome":"Santa Maria la Carità",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063090"
   },
@@ -45628,7 +45635,7 @@
   {
     "codice_belfiore":"I469",
     "nome":"Saviano",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063076"
   },
@@ -46020,7 +46027,7 @@
   {
     "codice_belfiore":"I540",
     "nome":"Scisciano",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063077"
   },
@@ -46664,7 +46671,7 @@
   {
     "codice_belfiore":"I652",
     "nome":"Serrara Fontana",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063078"
   },
@@ -47574,7 +47581,7 @@
   {
     "codice_belfiore":"I820",
     "nome":"Somma Vesuviana",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063079"
   },
@@ -47812,7 +47819,7 @@
   {
     "codice_belfiore":"I862",
     "nome":"Sorrento",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063080"
   },
@@ -48477,7 +48484,7 @@
   {
     "codice_belfiore":"I978",
     "nome":"Striano",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063081"
   },
@@ -49380,7 +49387,7 @@
   {
     "codice_belfiore":"L142",
     "nome":"Terzigno",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063082"
   },
@@ -49933,7 +49940,7 @@
   {
     "codice_belfiore":"L245",
     "nome":"Torre Annunziata",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063083"
   },
@@ -50080,7 +50087,7 @@
   {
     "codice_belfiore":"L259",
     "nome":"Torre del Greco",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063084"
   },
@@ -50577,7 +50584,7 @@
   {
     "codice_belfiore":"M280",
     "nome":"Trecase",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063091"
   },
@@ -51158,7 +51165,7 @@
   {
     "codice_belfiore":"L460",
     "nome":"Tufino",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063085"
   },
@@ -53335,7 +53342,7 @@
   {
     "codice_belfiore":"L845",
     "nome":"Vico Equense",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063086"
   },
@@ -54301,7 +54308,7 @@
   {
     "codice_belfiore":"G309",
     "nome":"Villaricca",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063087"
   },
@@ -54560,7 +54567,7 @@
   {
     "codice_belfiore":"M072",
     "nome":"Visciano",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063088"
   },
@@ -54791,7 +54798,7 @@
   {
     "codice_belfiore":"M115",
     "nome":"Volla",
-    "provincia":null,
+    "provincia":"NA",
     "regione":"Campania",
     "codice_istat":"063089"
   },
@@ -55249,12 +55256,5 @@
     "provincia":"VV",
     "regione":"Calabria",
     "codice_istat":"102050"
-  },
-  {
-    "codice_belfiore":"F931",
-    "nome":null,
-    "provincia":"TO",
-    "regione":"Piemonte",
-    "codice_istat":"001168"
   }
 ]

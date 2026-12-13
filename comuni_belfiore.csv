@@ -16,7 +16,7 @@ A018,Acciano,AQ,Abruzzo,066001
 A019,Accumoli,RI,Lazio,057001
 A020,Acerenza,PZ,Basilicata,076002
 A023,Acerno,SA,Campania,065001
-A024,Acerra,,Campania,063001
+A024,Acerra,NA,Campania,063001
 A025,Aci Bonaccorsi,CT,Sicilia,087001
 A026,Aci Castello,CT,Sicilia,087002
 A027,Aci Catena,CT,Sicilia,087003
@@ -50,10 +50,10 @@ A059,Adria,RO,Veneto,029001
 A060,Adro,BS,Lombardia,017002
 A061,Affi,VR,Veneto,023001
 A062,Affile,RM,Lazio,058001
-A064,Afragola,,Campania,063002
+A064,Afragola,NA,Campania,063002
 A065,Africo,RC,Calabria,080001
 A067,Agazzano,PC,Emilia-Romagna,033001
-A068,Agerola,,Campania,063003
+A068,Agerola,NA,Campania,063003
 A069,Aggius,OT,Sardegna,113001
 A070,Agira,EN,Sicilia,086001
 A071,Agliana,PT,Toscana,047002
@@ -220,7 +220,7 @@ A263,Amendolara,CS,Calabria,078011
 A264,Ameno,NO,Piemonte,003002
 A265,Amorosi,BN,Campania,062002
 A267,Ampezzo,UD,Friuli-Venezia Giulia,030003
-A268,Anacapri,,Campania,063004
+A268,Anacapri,NA,Campania,063004
 A269,Anagni,FR,Lazio,060006
 A270,Ancarano,TE,Abruzzo,067002
 A271,Ancona,AN,Marche,042002
@@ -367,7 +367,7 @@ A452,Arvier,AO,Valle d'Aosta/Vallée d'Aoste,007005
 A453,Arzachena,OT,Sardegna,113004
 A440,Arzago d'Adda,BG,Lombardia,016013
 A454,Arzana,OG,Sardegna,116001
-A455,Arzano,,Campania,063005
+A455,Arzano,NA,Campania,063005
 A458,Arzergrande,PD,Veneto,028007
 A459,Arzignano,VI,Veneto,024008
 A460,Ascea,SA,Campania,065009
@@ -436,7 +436,7 @@ A531,Azzate,VA,Lombardia,012006
 A532,Azzio,VA,Lombardia,012007
 A533,Azzone,BG,Lombardia,016017
 A534,Baceno,VB,Piemonte,103006
-A535,Bacoli,,Campania,063006
+A535,Bacoli,NA,Campania,063006
 A536,Badalucco,IM,Liguria,008006
 M214,Badesi,OT,Sardegna,113005
 A537,Badia,BZ,Trentino-Alto Adige/Südtirol,021006
@@ -498,7 +498,7 @@ A613,Baone,PD,Veneto,028009
 A614,Baradili,OR,Sardegna,115010
 A615,Baragiano,PZ,Basilicata,076010
 A616,Baranello,CB,Molise,070002
-A617,Barano d'Ischia,,Campania,063007
+A617,Barano d'Ischia,NA,Campania,063007
 A618,Baranzate,MI,Lombardia,015250
 A619,Barasso,VA,Lombardia,012008
 A621,Baratili San Pietro,OR,Sardegna,115011
@@ -844,8 +844,8 @@ B070,Boschi Sant'Anna,VR,Veneto,023010
 B073,Bosco Chiesanuova,VR,Veneto,023011
 B071,Bosco Marengo,AL,Piemonte,006021
 B075,Bosconero,TO,Piemonte,001033
-B076,Boscoreale,,Campania,063008
-B077,Boscotrecase,,Campania,063009
+B076,Boscoreale,NA,Campania,063008
+B077,Boscotrecase,NA,Campania,063009
 B079,Bosia,CN,Piemonte,004026
 B080,Bosio,AL,Piemonte,006022
 B081,Bosisio Parini,LC,Lombardia,097009
@@ -949,7 +949,7 @@ B220,Brunico,BZ,Trentino-Alto Adige/Südtirol,021013
 B221,Bruno,AT,Piemonte,005010
 B223,Brusaporto,BG,Lombardia,016042
 B225,Brusasco,TO,Piemonte,001039
-B227,Brusciano,,Campania,063010
+B227,Brusciano,NA,Campania,063010
 B228,Brusimpiano,VA,Lombardia,012024
 B229,Brusnengo,BI,Piemonte,096007
 B230,Brusson,AO,Valle d'Aosta/Vallée d'Aoste,007012
@@ -1038,7 +1038,7 @@ B366,Caiolo,SO,Lombardia,014011
 B367,Cairano,AV,Campania,064013
 B368,Cairate,VA,Lombardia,012029
 B369,Cairo Montenotte,SV,Liguria,009015
-B371,Caivano,,Campania,063011
+B371,Caivano,NA,Campania,063011
 B374,Calabritto,AV,Campania,064014
 B375,Calalzo di Cadore,BL,Veneto,025008
 B376,Calamandrana,AT,Piemonte,005013
@@ -1104,7 +1104,7 @@ B446,Calvi dell'Umbria,TR,Umbria,055008
 B447,Calvignano,PV,Lombardia,018025
 B448,Calvignasco,MI,Lombardia,015042
 B450,Calvisano,BS,Lombardia,017034
-B452,Calvizzano,,Campania,063012
+B452,Calvizzano,NA,Campania,063012
 B453,Camagna Monferrato,AL,Piemonte,006026
 B455,Camaiore,LU,Toscana,046005
 B457,Camandona,BI,Piemonte,096009
@@ -1191,7 +1191,7 @@ B559,Camporosso,IM,Liguria,008011
 B561,Camporotondo Etneo,CT,Sicilia,087012
 B562,Camporotondo di Fiastrone,MC,Marche,043008
 B563,Camposampiero,PD,Veneto,028019
-B565,Camposano,,Campania,063013
+B565,Camposano,NA,Campania,063013
 B566,Camposanto,MO,Emilia-Romagna,036004
 B567,Campospinoso Albaredo,PV,Lombardia,018026
 B569,Campotosto,AQ,Abruzzo,066016
@@ -1294,7 +1294,7 @@ B691,Caprarola,VT,Lazio,056015
 B692,Caprauna,CN,Piemonte,004039
 B693,Caprese Michelangelo,AR,Toscana,051007
 B694,Caprezzo,VB,Piemonte,103018
-B696,Capri,,Campania,063014
+B696,Capri,NA,Campania,063014
 B695,Capri Leone,ME,Sicilia,083010
 B697,Capriana,TN,Trentino-Alto Adige/Südtirol,022040
 B698,Capriano del Colle,BS,Lombardia,017037
@@ -1329,7 +1329,7 @@ B734,Caravonica,IM,Liguria,008012
 B735,Carbognano,VT,Lazio,056016
 B736,Carbonara Scrivia,AL,Piemonte,006030
 B741,Carbonara al Ticino,PV,Lombardia,018030
-B740,Carbonara di Nola,,Campania,063015
+B740,Carbonara di Nola,NA,Campania,063015
 B742,Carbonate,CO,Lombardia,013045
 B743,Carbone,PZ,Basilicata,076019
 B744,Carbonera,TV,Veneto,026008
@@ -1340,7 +1340,7 @@ B754,Cardano al Campo,VA,Lombardia,012032
 M285,Cardedu,OG,Sardegna,116004
 B756,Cardeto,RC,Calabria,080022
 B758,Cardinale,CZ,Calabria,079018
-B759,Cardito,,Campania,063016
+B759,Cardito,NA,Campania,063016
 B755,Cardè,CN,Piemonte,004042
 B760,Careggine,LU,Toscana,046008
 B762,Carema,TO,Piemonte,001057
@@ -1460,7 +1460,7 @@ B900,Casalmorano,CR,Lombardia,019022
 B901,Casalmoro,MN,Lombardia,020010
 B902,Casalnoceto,AL,Piemonte,006040
 B904,Casalnuovo Monterotaro,FG,Puglia,071013
-B905,Casalnuovo di Napoli,,Campania,063017
+B905,Casalnuovo di Napoli,NA,Campania,063017
 B907,Casaloldo,MN,Lombardia,020011
 B910,Casalpusterlengo,LO,Lombardia,098010
 B911,Casalromano,MN,Lombardia,020012
@@ -1471,10 +1471,10 @@ B917,Casalvecchio di Puglia,FG,Puglia,071014
 B919,Casalvieri,FR,Lazio,060018
 B920,Casalvolone,NO,Piemonte,003041
 B921,Casalzuigno,VA,Lombardia,012037
-B922,Casamarciano,,Campania,063018
+B922,Casamarciano,NA,Campania,063018
 B923,Casamassima,BA,Puglia,072015
-B924,Casamicciola Terme,,Campania,063019
-B925,Casandrino,,Campania,063020
+B924,Casamicciola Terme,NA,Campania,063019
+B925,Casandrino,NA,Campania,063020
 B928,Casanova Elvo,VC,Piemonte,002033
 B927,Casanova Lerrone,SV,Liguria,009019
 B929,Casanova Lonati,PV,Lombardia,018031
@@ -1491,7 +1491,7 @@ B939,Casarza Ligure,GE,Liguria,010011
 B941,Casasco,AL,Piemonte,006041
 B943,Casatenovo,LC,Lombardia,097016
 B945,Casatisma,PV,Lombardia,018032
-B946,Casavatore,,Campania,063021
+B946,Casavatore,NA,Campania,063021
 B947,Casazza,BG,Lombardia,016058
 B948,Cascia,PG,Umbria,054007
 B949,Casciago,VA,Lombardia,012038
@@ -1514,14 +1514,14 @@ B974,Caslino d'Erba,CO,Lombardia,013052
 B977,Casnate con Bernate,CO,Lombardia,013053
 B978,Casnigo,BG,Lombardia,016060
 B982,Casola Valsenio,RA,Emilia-Romagna,039005
-B980,Casola di Napoli,,Campania,063022
+B980,Casola di Napoli,NA,Campania,063022
 B979,Casola in Lunigiana,MS,Toscana,045004
 B984,Casole d'Elsa,SI,Toscana,052004
 B985,Casoli,CH,Abruzzo,069017
 B988,Casorate Primo,PV,Lombardia,018034
 B987,Casorate Sempione,VA,Lombardia,012039
 B989,Casorezzo,MI,Lombardia,015058
-B990,Casoria,,Campania,063023
+B990,Casoria,NA,Campania,063023
 B991,Casorzo Monferrato,AT,Piemonte,005020
 A472,Casperia,RI,Lazio,057012
 B993,Caspoggio,SO,Lombardia,014013
@@ -1642,7 +1642,7 @@ C125,Castellabate,SA,Campania,065031
 C126,Castellafiume,AQ,Abruzzo,066029
 C128,Castellalto,TE,Abruzzo,067011
 C130,Castellammare del Golfo,TP,Sicilia,081005
-C129,Castellammare di Stabia,,Campania,063024
+C129,Castellammare di Stabia,NA,Campania,063024
 C133,Castellamonte,TO,Piemonte,001066
 C134,Castellana Grotte,BA,Puglia,072017
 C135,Castellana Sicula,PA,Sicilia,082024
@@ -1683,7 +1683,7 @@ C178,Castello del Matese,CE,Campania,061025
 C186,Castello dell'Acqua,SO,Lombardia,014014
 A300,Castello di Annone,AT,Piemonte,005028
 C187,Castello di Brianza,LC,Lombardia,097019
-C188,Castello di Cisterna,,Campania,063025
+C188,Castello di Cisterna,NA,Campania,063025
 C190,Castello di Godego,TV,Veneto,026013
 C189,Castello-Molina di Fiemme,TN,Trentino-Alto Adige/Südtirol,022047
 C195,Castellucchio,MN,Lombardia,020016
@@ -1788,8 +1788,8 @@ C332,Castrezzato,BS,Lombardia,017045
 C334,Castri di Lecce,LE,Puglia,075017
 C335,Castrignano de' Greci,LE,Puglia,075018
 C336,Castrignano del Capo,LE,Puglia,075019
-C337,Castro,BG,Lombardia,016065
 M261,Castro,LE,Puglia,075096
+C337,Castro,BG,Lombardia,016065
 C338,Castro dei Volsci,FR,Lazio,060023
 C339,Castrocaro Terme e Terra del Sole,FC,Emilia-Romagna,040005
 C340,Castrocielo,FR,Lazio,060022
@@ -1908,7 +1908,7 @@ C489,Cerchiara di Calabria,CS,Calabria,078036
 C492,Cerchio,AQ,Abruzzo,066033
 C493,Cercino,SO,Lombardia,014017
 C494,Cercivento,UD,Friuli-Venezia Giulia,030022
-C495,Cercola,,Campania,063026
+C495,Cercola,NA,Campania,063026
 C496,Cerda,PA,Sicilia,082028
 C498,Cerea,VR,Veneto,023025
 C500,Ceregnano,RO,Veneto,029015
@@ -2056,7 +2056,7 @@ C668,Cianciana,AG,Sicilia,084015
 C672,Cibiana di Cadore,BL,Veneto,025013
 C673,Cicagna,GE,Liguria,010016
 C674,Cicala,CZ,Calabria,079030
-C675,Cicciano,,Campania,063027
+C675,Cicciano,NA,Campania,063027
 C676,Cicerale,SA,Campania,065042
 C677,Ciciliano,RM,Lazio,058030
 C678,Cicognolo,CR,Lombardia,019030
@@ -2070,7 +2070,7 @@ C689,Cimadolmo,TV,Veneto,026017
 C691,Cimbergo,BS,Lombardia,017054
 C696,Ciminna,PA,Sicilia,082030
 C695,Ciminà,RC,Calabria,080026
-C697,Cimitile,,Campania,063028
+C697,Cimitile,NA,Campania,063028
 C699,Cimolais,PN,Friuli-Venezia Giulia,093014
 C700,Cimone,TN,Trentino-Alto Adige/Südtirol,022058
 C701,Cinaglio,AT,Piemonte,005039
@@ -2245,7 +2245,7 @@ C925,Comezzano-Cizzago,BS,Lombardia,017060
 C926,Comignago,NO,Piemonte,003052
 C927,Comiso,RG,Sicilia,088003
 C928,Comitini,AG,Sicilia,084016
-C929,Comiziano,,Campania,063029
+C929,Comiziano,NA,Campania,063029
 C930,Commessaggio,MN,Lombardia,020020
 C931,Commezzadura,TN,Trentino-Alto Adige/Südtirol,022064
 C933,Como,CO,Lombardia,013075
@@ -2418,7 +2418,7 @@ D162,Cressa,NO,Piemonte,003055
 D165,Crevacuore,BI,Piemonte,096021
 D166,Crevalcore,BO,Emilia-Romagna,037024
 D168,Crevoladossola,VB,Piemonte,103025
-D170,Crispano,,Campania,063030
+D170,Crispano,NA,Campania,063030
 D171,Crispiano,TA,Puglia,073004
 D172,Crissolo,CN,Piemonte,004077
 D175,Crocefieschi,GE,Liguria,010020
@@ -2597,7 +2597,7 @@ D420,Erbezzo,VR,Veneto,023033
 D421,Erbusco,BS,Lombardia,017069
 D419,Erbè,VR,Veneto,023032
 D422,Erchie,BR,Puglia,074006
-H243,Ercolano,,Campania,063064
+H243,Ercolano,NA,Campania,063064
 D423,Erice,TP,Sicilia,081008
 D424,Erli,SV,Liguria,009028
 D426,Erto e Casso,PN,Friuli-Venezia Giulia,093019
@@ -2809,7 +2809,7 @@ D696,Forenza,PZ,Basilicata,076033
 D697,Foresto Sparso,BG,Lombardia,016104
 D700,Forgaria nel Friuli,UD,Friuli-Venezia Giulia,030137
 D701,Forino,AV,Campania,064034
-D702,Forio,,Campania,063031
+D702,Forio,NA,Campania,063031
 D705,Forlimpopoli,FC,Emilia-Romagna,040013
 D704,Forlì,FC,Emilia-Romagna,040012
 D703,Forlì del Sannio,IS,Molise,094020
@@ -2879,8 +2879,8 @@ D785,Frasso Sabino,RI,Lazio,057030
 D784,Frasso Telesino,BN,Campania,062035
 D788,Fratta Polesine,RO,Veneto,029024
 D787,Fratta Todina,PG,Umbria,054020
-D789,Frattamaggiore,,Campania,063032
-D790,Frattaminore,,Campania,063033
+D789,Frattamaggiore,NA,Campania,063032
+D790,Frattaminore,NA,Campania,063033
 D791,Fratte Rosa,PU,Marche,041016
 D793,Frazzanò,ME,Sicilia,083026
 D794,Fregona,TV,Veneto,026030
@@ -3091,7 +3091,7 @@ E049,Girasole,OG,Sardegna,116007
 E050,Girifalco,CZ,Calabria,079059
 E052,Gissi,CH,Abruzzo,069041
 E053,Giuggianello,LE,Puglia,075032
-E054,Giugliano in Campania,,Campania,063034
+E054,Giugliano in Campania,NA,Campania,063034
 E055,Giuliana,PA,Sicilia,082039
 E056,Giuliano Teatino,CH,Abruzzo,069042
 E057,Giuliano di Roma,FR,Lazio,060041
@@ -3151,7 +3151,7 @@ E126,Gradoli,VT,Lazio,056028
 E127,Graffignana,LO,Lombardia,098028
 E128,Graffignano,VT,Lazio,056029
 E130,Graglia,BI,Piemonte,096028
-E131,Gragnano,,Campania,063035
+E131,Gragnano,NA,Campania,063035
 E132,Gragnano Trebbiense,PC,Emilia-Romagna,033024
 E133,Grammichele,CT,Sicilia,087018
 E134,Grana Monferrato,AT,Piemonte,005056
@@ -3222,7 +3222,7 @@ E217,Grumello Cremonese ed Uniti,CR,Lombardia,019051
 E219,Grumello del Monte,BG,Lombardia,016120
 E221,Grumento Nova,PZ,Basilicata,076037
 E223,Grumo Appula,BA,Puglia,072024
-E224,Grumo Nevano,,Campania,063036
+E224,Grumo Nevano,NA,Campania,063036
 E226,Grumolo delle Abbadesse,VI,Veneto,024047
 E227,Guagnano,LE,Puglia,075034
 E228,Gualdo,MC,Marche,043021
@@ -3293,7 +3293,7 @@ E325,Irma,BS,Lombardia,017084
 E326,Irsina,MT,Basilicata,077013
 E327,Isasca,CN,Piemonte,004103
 E328,Isca sullo Ionio,CZ,Calabria,079063
-E329,Ischia,,Campania,063037
+E329,Ischia,NA,Campania,063037
 E330,Ischia di Castro,VT,Lazio,056031
 E332,Ischitella,FG,Puglia,071025
 E333,Iseo,BS,Lombardia,017085
@@ -3360,7 +3360,7 @@ M348,La Valletta Brianza,LC,Lombardia,097092
 E392,Labico,RM,Lazio,058049
 E393,Labro,RI,Lazio,057032
 E395,Lacchiarella,MI,Lombardia,015115
-E396,Lacco Ameno,,Campania,063038
+E396,Lacco Ameno,NA,Campania,063038
 E397,Lacedonia,AV,Campania,064041
 E398,Laces,BZ,Trentino-Alto Adige/Südtirol,021037
 E400,Laconi,OR,Sardegna,115028
@@ -3484,7 +3484,7 @@ M371,Lessona,BI,Piemonte,096085
 E553,Lestizza,UD,Friuli-Venezia Giulia,030048
 E554,Letino,CE,Campania,061044
 E555,Letojanni,ME,Sicilia,083038
-E557,Lettere,,Campania,063039
+E557,Lettere,NA,Campania,063039
 E558,Lettomanoppello,PE,Abruzzo,068020
 E559,Lettopalena,CH,Abruzzo,069048
 E560,Levanto,SP,Liguria,011017
@@ -3524,11 +3524,11 @@ E611,Liscia,CH,Abruzzo,069049
 E613,Lisciano Niccone,PG,Umbria,054025
 E615,Lisio,CN,Piemonte,004111
 E617,Lissone,MB,Lombardia,108028
-E620,Liveri,,Campania,063040
+E620,Liveri,NA,Campania,063040
 E621,Livigno,SO,Lombardia,014037
 E622,Livinallongo del Col di Lana,BL,Veneto,025030
-E623,Livo,CO,Lombardia,013130
 E624,Livo,TN,Trentino-Alto Adige/Südtirol,022106
+E623,Livo,CO,Lombardia,013130
 E625,Livorno,LI,Toscana,049009
 E626,Livorno Ferraris,VC,Piemonte,002071
 E627,Livraga,LO,Lombardia,098030
@@ -3753,7 +3753,7 @@ E914,Marano Marchesato,CS,Calabria,078076
 E915,Marano Principato,CS,Calabria,078077
 E907,Marano Ticino,NO,Piemonte,003091
 E912,Marano Vicentino,VI,Veneto,024056
-E906,Marano di Napoli,,Campania,063041
+E906,Marano di Napoli,NA,Campania,063041
 E911,Marano di Valpolicella,VR,Veneto,023046
 E905,Marano sul Panaro,MO,Emilia-Romagna,036020
 E917,Maranzana,AT,Piemonte,005061
@@ -3784,8 +3784,8 @@ E949,Mariana Mantovana,MN,Lombardia,020032
 E951,Mariano Comense,CO,Lombardia,013143
 E952,Mariano del Friuli,GO,Friuli-Venezia Giulia,031010
 E953,Marianopoli,CL,Sicilia,085008
-E954,Mariglianella,,Campania,063042
-E955,Marigliano,,Campania,063043
+E954,Mariglianella,NA,Campania,063042
+E955,Marigliano,NA,Campania,063043
 E956,Marina di Gioiosa Ionica,RC,Calabria,080045
 E957,Marineo,PA,Sicilia,082046
 E958,Marino,RM,Lazio,058057
@@ -3846,11 +3846,11 @@ F020,Masone,GE,Liguria,010032
 F023,Massa,MS,Toscana,045010
 F021,Massa Fermana,FM,Marche,109011
 F029,Massa Lombarda,RA,Emilia-Romagna,039013
-F030,Massa Lubrense,,Campania,063044
+F030,Massa Lubrense,NA,Campania,063044
 F032,Massa Marittima,GR,Toscana,053015
 F024,Massa Martana,PG,Umbria,054028
 F022,Massa d'Albe,AQ,Abruzzo,066054
-M289,Massa di Somma,,Campania,063092
+M289,Massa di Somma,NA,Campania,063092
 F025,Massa e Cozzile,PT,Toscana,047008
 F027,Massafra,TA,Puglia,073015
 F028,Massalengo,LO,Lombardia,098037
@@ -3910,7 +3910,7 @@ F107,Melilli,SR,Sicilia,089012
 F108,Melissa,KR,Calabria,101014
 F109,Melissano,LE,Puglia,075044
 F110,Melito Irpino,AV,Campania,064048
-F111,Melito di Napoli,,Campania,063045
+F111,Melito di Napoli,NA,Campania,063045
 F112,Melito di Porto Salvo,RC,Calabria,080050
 F113,Melizzano,BN,Campania,062039
 F114,Melle,CN,Piemonte,004122
@@ -3950,7 +3950,7 @@ F156,Mesola,FE,Emilia-Romagna,038014
 F157,Mesoraca,KR,Calabria,101015
 F158,Messina,ME,Sicilia,083048
 F161,Mestrino,PD,Veneto,028054
-F162,Meta,,Campania,063046
+F162,Meta,NA,Campania,063046
 F165,Mezzago,MB,Lombardia,108031
 F168,Mezzana,TN,Trentino-Alto Adige/Südtirol,022114
 F170,Mezzana Bigli,PV,Lombardia,018090
@@ -4184,7 +4184,7 @@ F653,Monte Urano,FM,Marche,109024
 F664,Monte Vidon Combatte,FM,Marche,109025
 F665,Monte Vidon Corrado,FM,Marche,109026
 F486,Monte di Malo,VI,Veneto,024063
-F488,Monte di Procida,,Campania,063047
+F488,Monte di Procida,NA,Campania,063047
 D746,Montebello Jonico,RC,Calabria,080053
 F442,Montebello Vicentino,VI,Veneto,024060
 F440,Montebello della Battaglia,PV,Lombardia,018095
@@ -4445,7 +4445,7 @@ F793,Muccia,MC,Marche,043034
 F795,Muggia,TS,Friuli-Venezia Giulia,032003
 F797,Muggiò,MB,Lombardia,108034
 F798,Mugnano del Cardinale,AV,Campania,064065
-F799,Mugnano di Napoli,,Campania,063048
+F799,Mugnano di Napoli,NA,Campania,063048
 F801,Mulazzano,LO,Lombardia,098041
 F802,Mulazzo,MS,Toscana,045012
 F806,Mura,BS,Lombardia,017115
@@ -4468,7 +4468,7 @@ F832,Muzzana del Turgnano,UD,Friuli-Venezia Giulia,030064
 F833,Muzzano,BI,Piemonte,096038
 F835,Nago-Torbole,TN,Trentino-Alto Adige/Südtirol,022124
 F836,Nalles,BZ,Trentino-Alto Adige/Südtirol,021055
-F839,Napoli,,Campania,063049
+F839,Napoli,NA,Campania,063049
 F840,Narbolia,OR,Sardegna,115038
 F841,Narcao,CI,Sardegna,119012
 F843,Nardodipace,VV,Calabria,102024
@@ -4536,12 +4536,13 @@ F920,Nogaredo,TN,Trentino-Alto Adige/Südtirol,022127
 F921,Nogarole Rocca,VR,Veneto,023054
 F922,Nogarole Vicentino,VI,Veneto,024072
 F923,Noicattaro,BA,Puglia,072032
-F924,Nola,,Campania,063050
+F924,Nola,NA,Campania,063050
 F925,Nole,TO,Piemonte,001166
 F926,Noli,SV,Liguria,009042
 F927,Nomaglio,TO,Piemonte,001167
 F929,Nomi,TN,Trentino-Alto Adige/Südtirol,022128
 F930,Nonantola,MO,Emilia-Romagna,036027
+F931,None,TO,Piemonte,001168
 F932,Nonio,VB,Piemonte,103048
 F933,Noragugume,NU,Sardegna,114026
 F934,Norbello,OR,Sardegna,115040
@@ -4750,7 +4751,7 @@ G188,Otranto,LE,Puglia,075057
 G189,Otricoli,TR,Umbria,055024
 G191,Ottana,NU,Sardegna,114041
 G192,Ottati,SA,Campania,065086
-G190,Ottaviano,,Campania,063051
+G190,Ottaviano,NA,Campania,063051
 G193,Ottiglio,AL,Piemonte,006120
 G194,Ottobiano,PV,Lombardia,018106
 G195,Ottone,PC,Emilia-Romagna,033030
@@ -4826,7 +4827,7 @@ G277,Palizzi,RC,Calabria,080056
 G278,Pallagorio,KR,Calabria,101016
 G280,Pallanzeno,VB,Piemonte,103052
 G281,Pallare,SV,Liguria,009047
-G283,Palma Campania,,Campania,063052
+G283,Palma Campania,NA,Campania,063052
 G282,Palma di Montechiaro,AG,Sicilia,084027
 G284,Palmanova,UD,Friuli-Venezia Giulia,030070
 G285,Palmariggi,LE,Puglia,075058
@@ -5040,7 +5041,7 @@ G560,Pianezze,VI,Veneto,024077
 G561,Pianfei,CN,Piemonte,004165
 G564,Pianico,BG,Lombardia,016162
 G565,Pianiga,VE,Veneto,027028
-G568,Piano di Sorrento,,Campania,063053
+G568,Piano di Sorrento,NA,Campania,063053
 D546,Pianopoli,CZ,Calabria,079096
 G570,Pianoro,BO,Emilia-Romagna,037047
 G571,Piansano,VT,Lazio,056043
@@ -5124,7 +5125,7 @@ G664,Pignone,SP,Liguria,011021
 G665,Pigra,CO,Lombardia,013184
 G666,Pila,VC,Piemonte,002096
 G669,Pimentel,CA,Sardegna,118036
-G670,Pimonte,,Campania,063054
+G670,Pimonte,NA,Campania,063054
 G671,Pinarolo Po,PV,Lombardia,018115
 G672,Pinasca,TO,Piemonte,001190
 G673,Pincara,RO,Veneto,029036
@@ -5201,7 +5202,7 @@ M324,Poggio Torriana,RN,Emilia-Romagna,099028
 G754,Poggio a Caiano,PO,Toscana,100004
 G758,Poggiodomo,PG,Umbria,054042
 G760,Poggiofiorito,CH,Abruzzo,069067
-G762,Poggiomarino,,Campania,063055
+G762,Poggiomarino,NA,Campania,063055
 G767,Poggioreale,TP,Sicilia,081016
 G769,Poggiorsini,BA,Puglia,072034
 G431,Poggiridenti,SO,Lombardia,014051
@@ -5225,7 +5226,7 @@ G791,Polistena,RC,Calabria,080061
 G792,Polizzi Generosa,PA,Sicilia,082058
 G793,Polla,SA,Campania,065097
 G794,Pollein,AO,Valle d'Aosta/Vallée d'Aoste,007049
-G795,Pollena Trocchia,,Campania,063056
+G795,Pollena Trocchia,NA,Campania,063056
 F567,Pollenza,MC,Marche,043041
 G796,Pollica,SA,Campania,065098
 G797,Pollina,PA,Sicilia,082059
@@ -5242,8 +5243,8 @@ G807,Pomaro Monferrato,AL,Piemonte,006131
 G808,Pomarolo,TN,Trentino-Alto Adige/Südtirol,022144
 G809,Pombia,NO,Piemonte,003121
 G811,Pomezia,RM,Lazio,058079
-G812,Pomigliano d'Arco,,Campania,063057
-G813,Pompei,,Campania,063058
+G812,Pomigliano d'Arco,NA,Campania,063057
+G813,Pompei,NA,Campania,063058
 G814,Pompeiana,IM,Liguria,008044
 G815,Pompiano,BS,Lombardia,017146
 G816,Pomponesco,MN,Lombardia,020043
@@ -5313,7 +5314,7 @@ G894,Portacomaro,AT,Piemonte,005087
 G895,Portalbera,PV,Lombardia,018118
 G900,Porte,TO,Piemonte,001200
 M358,Porte di Rendena,TN,Trentino-Alto Adige/Südtirol,022244
-G902,Portici,,Campania,063059
+G902,Portici,NA,Campania,063059
 G903,Portico di Caserta,CE,Campania,061062
 G904,Portico e San Benedetto,FC,Emilia-Romagna,040031
 G905,Portigliola,RC,Calabria,080062
@@ -5367,7 +5368,7 @@ G957,Pozzoleone,VI,Veneto,024082
 G961,Pozzolo Formigaro,AL,Piemonte,006138
 G962,Pozzomaggiore,SS,Sardegna,112046
 G963,Pozzonovo,PD,Veneto,028070
-G964,Pozzuoli,,Campania,063060
+G964,Pozzuoli,NA,Campania,063060
 G965,Pozzuolo Martesana,MI,Lombardia,015178
 G966,Pozzuolo del Friuli,UD,Friuli-Venezia Giulia,030079
 G968,Pradalunga,BG,Lombardia,016173
@@ -5442,7 +5443,7 @@ M279,Priolo Gargallo,SR,Sicilia,089021
 G698,Priverno,LT,Lazio,059019
 H070,Prizzi,PA,Sicilia,082060
 H071,Proceno,VT,Lazio,056044
-H072,Procida,,Campania,063061
+H072,Procida,NA,Campania,063061
 H073,Propata,GE,Liguria,010045
 H074,Proserpio,CO,Lombardia,013192
 H076,Prossedi,LT,Lazio,059020
@@ -5464,7 +5465,7 @@ H096,Putignano,BA,Puglia,072036
 H097,Quadrelle,AV,Campania,064076
 H098,Quadri,CH,Abruzzo,069070
 H100,Quagliuzzo,TO,Piemonte,001208
-H101,Qualiano,,Campania,063062
+H101,Qualiano,NA,Campania,063062
 H102,Quaranti,AT,Piemonte,005088
 M414,Quaregna Cerreto,BI,Piemonte,096087
 H104,Quargnento,AL,Piemonte,006141
@@ -5473,7 +5474,7 @@ H107,Quarna Sotto,VB,Piemonte,103059
 H108,Quarona,VC,Piemonte,002107
 H109,Quarrata,PT,Toscana,047017
 H110,Quart,AO,Valle d'Aosta/Vallée d'Aoste,007054
-H114,Quarto,,Campania,063063
+H114,Quarto,NA,Campania,063063
 H117,Quarto d'Altino,VE,Veneto,027031
 H118,Quartu Sant'Elena,CA,Sardegna,118038
 H119,Quartucciu,CA,Sardegna,118039
@@ -5713,7 +5714,7 @@ H426,Roccanova,PZ,Basilicata,076069
 H427,Roccantica,RI,Lazio,057061
 H428,Roccapalumba,PA,Sicilia,082062
 H431,Roccapiemonte,SA,Campania,065108
-H433,Roccarainola,,Campania,063065
+H433,Roccarainola,NA,Campania,063065
 H434,Roccaraso,AQ,Abruzzo,066084
 H436,Roccaromana,CE,Campania,061071
 H442,Roccascalegna,CH,Abruzzo,069075
@@ -5948,8 +5949,8 @@ H746,Sambuco,CN,Piemonte,004204
 H749,Sammichele di Bari,BA,Puglia,072039
 H013,Samo,RC,Calabria,080070
 H752,Samolaco,SO,Lombardia,014057
-H753,Samone,TO,Piemonte,001235
 H754,Samone,TN,Trentino-Alto Adige/Südtirol,022165
+H753,Samone,TO,Piemonte,001235
 H755,Sampeyre,CN,Piemonte,004205
 H756,Samugheo,OR,Sardegna,115053
 H760,San Bartolomeo Val Cavargna,CO,Lombardia,013204
@@ -6038,7 +6039,7 @@ H856,San Gavino Monreale,VS,Sardegna,117014
 H857,San Gemini,TR,Umbria,055029
 H858,San Genesio Atesino,BZ,Trentino-Alto Adige/Südtirol,021079
 H859,San Genesio ed Uniti,PV,Lombardia,018135
-H860,San Gennaro Vesuviano,,Campania,063066
+H860,San Gennaro Vesuviano,NA,Campania,063066
 H862,San Germano Chisone,TO,Piemonte,001242
 H861,San Germano Vercellese,VC,Piemonte,002131
 H865,San Gervasio Bresciano,BS,Lombardia,017172
@@ -6059,7 +6060,7 @@ H878,San Giorgio Monferrato,AL,Piemonte,006153
 H889,San Giorgio Morgeto,RC,Calabria,080071
 H887,San Giorgio Piacentino,PC,Emilia-Romagna,033040
 H899,San Giorgio Scarampi,AT,Piemonte,005098
-H892,San Giorgio a Cremano,,Campania,063067
+H892,San Giorgio a Cremano,NA,Campania,063067
 H880,San Giorgio a Liri,FR,Lazio,060063
 H894,San Giorgio del Sannio,BN,Campania,062058
 H891,San Giorgio della Richinvelda,PN,Friuli-Venezia Giulia,093038
@@ -6096,7 +6097,7 @@ A562,San Giuliano Terme,PI,Toscana,050031
 H928,San Giuliano del Sannio,CB,Molise,070067
 H929,San Giuliano di Puglia,CB,Molise,070068
 H933,San Giuseppe Jato,PA,Sicilia,082064
-H931,San Giuseppe Vesuviano,,Campania,063068
+H931,San Giuseppe Vesuviano,NA,Campania,063068
 H935,San Giustino,PG,Umbria,054044
 H936,San Giusto Canavese,TO,Piemonte,001246
 H937,San Godenzo,FI,Toscana,048039
@@ -6194,7 +6195,7 @@ I065,San Pancrazio,BZ,Trentino-Alto Adige/Südtirol,021084
 I066,San Pancrazio Salentino,BR,Puglia,074015
 G407,San Paolo,BS,Lombardia,017138
 B906,San Paolo Albanese,PZ,Basilicata,076020
-I073,San Paolo Bel Sito,,Campania,063069
+I073,San Paolo Bel Sito,NA,Campania,063069
 I076,San Paolo Solbrito,AT,Piemonte,005101
 B310,San Paolo d'Argon,BG,Lombardia,016189
 I072,San Paolo di Civitate,FG,Puglia,071050
@@ -6250,7 +6251,7 @@ I145,San Salvatore Telesino,BN,Campania,062068
 I147,San Salvatore di Fitalia,ME,Sicilia,083082
 I148,San Salvo,CH,Abruzzo,069083
 I150,San Sebastiano Curone,AL,Piemonte,006155
-I151,San Sebastiano al Vesuvio,,Campania,063070
+I151,San Sebastiano al Vesuvio,NA,Campania,063070
 I152,San Sebastiano da Po,TO,Piemonte,001253
 I153,San Secondo Parmense,PR,Emilia-Romagna,034033
 I154,San Secondo di Pinerolo,TO,Piemonte,001254
@@ -6264,8 +6265,8 @@ I165,San Sosti,CS,Calabria,078128
 I166,San Sperate,CA,Sardegna,118044
 I373,San Stino di Livenza,VE,Veneto,027036
 I261,San Tammaro,CE,Campania,061085
-I329,San Teodoro,OT,Sardegna,113021
 I328,San Teodoro,ME,Sicilia,083090
+I329,San Teodoro,OT,Sardegna,113021
 I347,San Tomaso Agordino,BL,Veneto,025049
 I377,San Valentino Torio,SA,Campania,065132
 I376,San Valentino in Abruzzo Citeriore,PE,Abruzzo,068038
@@ -6275,7 +6276,7 @@ I384,San Vero Milis,OR,Sardegna,115055
 I390,San Vincenzo,LI,Toscana,049018
 I388,San Vincenzo La Costa,CS,Calabria,078135
 I389,San Vincenzo Valle Roveto,AQ,Abruzzo,066092
-I391,San Vitaliano,,Campania,063075
+I391,San Vitaliano,NA,Campania,063075
 I402,San Vito,CA,Sardegna,118045
 I394,San Vito Chietino,CH,Abruzzo,069086
 I407,San Vito Lo Capo,TP,Sicilia,081020
@@ -6320,7 +6321,7 @@ I199,Sant'Agata di Militello,ME,Sicilia,083084
 I193,Sant'Agata di Puglia,FG,Puglia,071052
 I202,Sant'Agata li Battiati,CT,Sicilia,087045
 I196,Sant'Agata sul Santerno,RA,Emilia-Romagna,039017
-I208,Sant'Agnello,,Campania,063071
+I208,Sant'Agnello,NA,Campania,063071
 I210,Sant'Albano Stura,CN,Piemonte,004211
 I215,Sant'Alessio Siculo,ME,Sicilia,083085
 I213,Sant'Alessio con Vialone,PV,Lombardia,018141
@@ -6329,7 +6330,7 @@ I216,Sant'Alfio,CT,Sicilia,087046
 I258,Sant'Ambrogio di Torino,TO,Piemonte,001255
 I259,Sant'Ambrogio di Valpolicella,VR,Veneto,023077
 I256,Sant'Ambrogio sul Garigliano,FR,Lazio,060065
-I262,Sant'Anastasia,,Campania,063072
+I262,Sant'Anastasia,NA,Campania,063072
 I263,Sant'Anatolia di Narco,PG,Umbria,054045
 I266,Sant'Andrea Apostolo dello Ionio,CZ,Calabria,079118
 I271,Sant'Andrea Frius,CA,Sardegna,118046
@@ -6354,10 +6355,10 @@ I286,Sant'Angelo in Pontano,MC,Marche,043048
 I287,Sant'Angelo in Vado,PU,Marche,041057
 M209,Sant'Anna Arresi,CI,Sardegna,119019
 I292,Sant'Anna d'Alfaedo,VR,Veneto,023078
-I293,Sant'Antimo,,Campania,063073
+I293,Sant'Antimo,NA,Campania,063073
 I294,Sant'Antioco,CI,Sardegna,119020
 I296,Sant'Antonino di Susa,TO,Piemonte,001256
-I300,Sant'Antonio Abate,,Campania,063074
+I300,Sant'Antonio Abate,NA,Campania,063074
 M276,Sant'Antonio di Gallura,OT,Sardegna,113023
 I302,Sant'Apollinare,FR,Lazio,060067
 I305,Sant'Arcangelo,PZ,Basilicata,076080
@@ -6428,7 +6429,7 @@ I238,Santa Maria del Molise,IS,Molise,094045
 I237,Santa Maria della Versa,PV,Lombardia,018143
 I240,Santa Maria di Licodia,CT,Sicilia,087047
 I242,Santa Maria di Sala,VE,Veneto,027035
-M273,Santa Maria la Carità,,Campania,063090
+M273,Santa Maria la Carità,NA,Campania,063090
 I247,Santa Maria la Fossa,CE,Campania,061084
 I248,Santa Maria la Longa,UD,Friuli-Venezia Giulia,030104
 I253,Santa Marina,SA,Campania,065127
@@ -6517,7 +6518,7 @@ I466,Sauze d'Oulx,TO,Piemonte,001259
 I465,Sauze di Cesana,TO,Piemonte,001258
 I467,Sava,TA,Puglia,073026
 I468,Savelli,KR,Calabria,101023
-I469,Saviano,,Campania,063076
+I469,Saviano,NA,Campania,063076
 I470,Savigliano,CN,Piemonte,004215
 I471,Savignano Irpino,AV,Campania,064096
 I473,Savignano sul Panaro,MO,Emilia-Romagna,036041
@@ -6573,7 +6574,7 @@ D290,Scigliano,CS,Calabria,078139
 I537,Scilla,RC,Calabria,080085
 I538,Scillato,PA,Sicilia,082081
 I539,Sciolze,TO,Piemonte,001262
-I540,Scisciano,,Campania,063077
+I540,Scisciano,NA,Campania,063077
 I541,Sclafani Bagni,PA,Sicilia,082069
 I543,Scontrone,AQ,Abruzzo,066094
 I544,Scopa,VC,Piemonte,002134
@@ -6665,7 +6666,7 @@ F357,Serramazzoni,MO,Emilia-Romagna,036042
 I648,Serramezzana,SA,Campania,065139
 I649,Serramonacesca,PE,Abruzzo,068040
 I651,Serrapetrona,MC,Marche,043051
-I652,Serrara Fontana,,Campania,063078
+I652,Serrara Fontana,NA,Campania,063078
 I655,Serrastretta,CZ,Calabria,079129
 I656,Serrata,RC,Calabria,080087
 I659,Serravalle Langhe,CN,Piemonte,004219
@@ -6795,7 +6796,7 @@ I813,Solza,BG,Lombardia,016251
 I815,Somaglia,LO,Lombardia,098054
 I817,Somano,CN,Piemonte,004221
 I819,Somma Lombardo,VA,Lombardia,012123
-I820,Somma Vesuviana,,Campania,063079
+I820,Somma Vesuviana,NA,Campania,063079
 I821,Sommacampagna,VR,Veneto,023082
 I823,Sommariva Perno,CN,Piemonte,004223
 I822,Sommariva del Bosco,CN,Piemonte,004222
@@ -6829,7 +6830,7 @@ I857,Soriso,NO,Piemonte,003140
 I858,Sorisole,BG,Lombardia,016202
 I860,Sormano,CO,Lombardia,013217
 I861,Sorradile,OR,Sardegna,115072
-I862,Sorrento,,Campania,063080
+I862,Sorrento,NA,Campania,063080
 I863,Sorso,SS,Sardegna,112055
 I864,Sortino,SR,Sicilia,089019
 I865,Sospiro,CR,Lombardia,019099
@@ -6924,7 +6925,7 @@ I974,Stregna,UD,Friuli-Venezia Giulia,030111
 I975,Strembo,TN,Trentino-Alto Adige/Südtirol,022184
 I976,Stresa,VB,Piemonte,103064
 I977,Strevi,AL,Piemonte,006168
-I978,Striano,,Campania,063081
+I978,Striano,NA,Campania,063081
 I980,Strona,BI,Piemonte,096065
 I981,Stroncone,TR,Umbria,055031
 I982,Strongoli,KR,Calabria,101025
@@ -7053,7 +7054,7 @@ M381,Terre del Reno,FE,Emilia-Romagna,038028
 L138,Terricciola,PI,Toscana,050036
 L139,Terruggia,AL,Piemonte,006171
 L140,Tertenia,OG,Sardegna,116016
-L142,Terzigno,,Campania,063082
+L142,Terzigno,NA,Campania,063082
 L143,Terzo,AL,Piemonte,006172
 L144,Terzo d'Aquileia,UD,Friuli-Venezia Giulia,030120
 L145,Terzolas,TN,Trentino-Alto Adige/Südtirol,022195
@@ -7132,7 +7133,7 @@ L235,Torralba,SS,Sardegna,112060
 L237,Torrazza Coste,PV,Lombardia,018155
 L238,Torrazza Piemonte,TO,Piemonte,001273
 L239,Torrazzo,BI,Piemonte,096069
-L245,Torre Annunziata,,Campania,063083
+L245,Torre Annunziata,NA,Campania,063083
 L250,Torre Beretti e Castellaro,PV,Lombardia,018156
 L251,Torre Boldone,BG,Lombardia,016214
 L252,Torre Bormida,CN,Piemonte,004226
@@ -7153,7 +7154,7 @@ L262,Torre de' Negri,PV,Lombardia,018158
 L263,Torre de' Passeri,PE,Abruzzo,068043
 L258,Torre de' Picenardi,CR,Lombardia,019107
 L265,Torre de' Roveri,BG,Lombardia,016216
-L259,Torre del Greco,,Campania,063084
+L259,Torre del Greco,NA,Campania,063084
 L267,Torre di Mosto,VE,Veneto,027041
 L240,Torre di Ruggiero,CZ,Calabria,079148
 L244,Torre di Santa Maria,SO,Lombardia,014067
@@ -7224,7 +7225,7 @@ L348,Travo,PC,Emilia-Romagna,033043
 M361,Tre Ville,TN,Trentino-Alto Adige/Südtirol,022247
 L349,Trebaseleghe,PD,Veneto,028093
 L353,Trebisacce,CS,Calabria,078150
-M280,Trecase,,Campania,063091
+M280,Trecase,NA,Campania,063091
 L355,Trecastagni,CT,Sicilia,087050
 M318,Trecastelli,AN,Marche,042050
 L356,Trecate,NO,Piemonte,003149
@@ -7307,7 +7308,7 @@ L454,Truccazzano,MI,Lombardia,015224
 L455,Tubre,BZ,Trentino-Alto Adige/Südtirol,021103
 L458,Tufara,CB,Molise,070082
 L459,Tufillo,CH,Abruzzo,069097
-L460,Tufino,,Campania,063085
+L460,Tufino,NA,Campania,063085
 L461,Tufo,AV,Campania,064113
 L462,Tuglie,LE,Puglia,075089
 L463,Tuili,VS,Sardegna,117022
@@ -7618,7 +7619,7 @@ L836,Vicalvi,FR,Lazio,060086
 L837,Vicari,PA,Sicilia,082078
 L838,Vicchio,FI,Toscana,048049
 L840,Vicenza,VI,Veneto,024116
-L845,Vico Equense,,Campania,063086
+L845,Vico Equense,NA,Campania,063086
 L842,Vico del Gargano,FG,Puglia,071059
 L843,Vico nel Lazio,FR,Lazio,060087
 L841,Vicoforte,CN,Piemonte,004242
@@ -7756,7 +7757,7 @@ M015,Villar San Costanzo,CN,Piemonte,004247
 M002,Villarbasse,TO,Piemonte,001302
 M003,Villarboit,VC,Piemonte,002163
 M004,Villareggia,TO,Piemonte,001304
-G309,Villaricca,,Campania,063087
+G309,Villaricca,NA,Campania,063087
 M009,Villaromagnano,AL,Piemonte,006186
 M011,Villarosa,EN,Sicilia,086020
 M016,Villasalto,CA,Sardegna,118069
@@ -7793,7 +7794,7 @@ M067,Vipiteno,BZ,Trentino-Alto Adige/Südtirol,021115
 M069,Virle Piemonte,TO,Piemonte,001310
 M070,Visano,BS,Lombardia,017203
 M071,Vische,TO,Piemonte,001311
-M072,Visciano,,Campania,063088
+M072,Visciano,NA,Campania,063088
 M073,Visco,UD,Friuli-Venezia Giulia,030135
 M077,Visone,AL,Piemonte,006187
 M078,Visso,MC,Marche,043057
@@ -7826,7 +7827,7 @@ M109,Voghera,PV,Lombardia,018182
 M110,Voghiera,FE,Emilia-Romagna,038023
 M111,Vogogna,VB,Piemonte,103077
 M113,Volano,TN,Trentino-Alto Adige/Südtirol,022224
-M115,Volla,,Campania,063089
+M115,Volla,NA,Campania,063089
 M116,Volongo,CR,Lombardia,019114
 M118,Volpago del Montello,TV,Veneto,026093
 M119,Volpara,PV,Lombardia,018183
@@ -7892,4 +7893,3 @@ M201,Zumaglia,BI,Piemonte,096083
 M202,Zumpano,CS,Calabria,078155
 M203,Zungoli,AV,Campania,064120
 M204,Zungri,VV,Calabria,102050
-F931,,TO,Piemonte,001168

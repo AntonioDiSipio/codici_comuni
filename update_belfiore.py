@@ -22,8 +22,8 @@ def update_data():
 
     print("Download completato. Elaborazione dati con Pandas...")
     
-    # Legge il file Excel mantenendo i valori come stringhe
-    df = pd.read_excel(io.BytesIO(response.content), dtype=str)
+    # Legge il file Excel mantenendo i valori come stringhe (evitando che 'NA' venga letto come NaN)
+    df = pd.read_excel(io.BytesIO(response.content), dtype=str, keep_default_na=False)
 
     # Mappatura esatta basata sulle colonne del file ISTAT
     column_mapping = {
