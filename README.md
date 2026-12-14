@@ -56,4 +56,4 @@ Sebbene i dati vengano estratti automaticamente dalla fonte ufficiale ISTAT, l'a
 
 Per utilizzi ufficiali, legali, fiscali o amministrativi si raccomanda di verificare sempre i dati direttamente sui portali istituzionali ufficiali (**ISTAT** e **Agenzia delle Entrate**).
 
-_Ultimo controllo automatico: 2026-12-07 14:33:19 UTC_
+_Ultimo controllo automatico: 2026-12-14 20:18:40 UTC_
